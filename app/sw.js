@@ -1,4 +1,4 @@
-// Offline cache for ساعة الصلاة web app. Prayer times/qibla compute locally; only weather & place need network.
+// Offline cache for مواعيد الصلوات web app. Prayer times/qibla compute locally; only weather & place need network.
 const CACHE = 'salah-v1';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 

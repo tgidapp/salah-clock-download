@@ -1,6 +1,6 @@
 # Place names database (OpenStreetMap)
 
-`places-osm.tsv` is the place-names table bundled in the «ساعة الصلاة» app. The app uses it to name the user's city or village without internet.
+`places-osm.tsv` is the place-names table bundled in the «مواعيد الصلوات» app. The app uses it to name the user's city or village without internet.
 
 - **Source:** OpenStreetMap, © OpenStreetMap contributors — https://www.openstreetmap.org/copyright
 - **Licence:** this database is made available under the Open Database License (ODbL) 1.0 — https://opendatacommons.org/licenses/odbl/1-0/

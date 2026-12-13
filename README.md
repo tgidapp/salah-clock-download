@@ -1,4 +1,4 @@
-# ساعة الصلاة — صفحة التنزيل
+# مواعيد الصلوات — صفحة التنزيل
 
 صفحة التنزيل: https://tgidapp.github.io/salah-clock-download/
 
